@@ -1,4 +1,4 @@
-# 🎄 Christmas Holiday 3D Addon — Новогодний 3D-аддон (Minecraft 26.2 – 26.4)
+# 🎄 Christmas Holiday 3D Addon (Made with AI) — Новогодний 3D-аддон (Сделано с ИИ) [Minecraft 26.2 – 26.4]
 
 > **🌍 Language / Язык:** [English](#-english-version) | [Русский](#-русская-версия)
 
@@ -7,7 +7,7 @@
 ## 🇬🇧 English Version
 
 **Transform your Minecraft world into a cozy winter wonderland!**
-The **Christmas Holiday 3D Addon** is a seasonal expansion designed to seamlessly complement your main resource pack. It replaces ordinary vanilla items and blocks with handcrafted 3D holiday furniture, festive lighting, gift-wrapped chests, and decorated Christmas trees — with **zero mods required** and **zero Z-fighting artifacts**.
+The **Christmas Holiday 3D Addon** *(Made with AI)* is a seasonal expansion designed to seamlessly complement your main resource pack. It replaces ordinary vanilla items and blocks with handcrafted-style 3D holiday furniture, festive lighting, gift-wrapped chests, and decorated Christmas trees — with **zero mods required** and **zero Z-fighting artifacts**.
 
 ### ✨ What’s Inside This Addon?
 
@@ -38,14 +38,14 @@ The **Christmas Holiday 3D Addon** is a seasonal expansion designed to seamlessl
 * **Q: Will the gift chests disappear after December 26?**
   * **A:** **No!** Unlike Mojang's built-in 3-day Easter egg, these gift textures are applied directly to `normal` and `trapped` chests, so they stay festive 365 days a year.
 * **Q: Can I use this addon in videos, modpacks, or servers?**
-  * **A:** **Yes!** All textures and 3D models in this addon were created from scratch under the **MIT License**, so you are free to use it in YouTube/TikTok videos, streams, and server packs.
+  * **A:** **Yes!** All textures and 3D models in this addon were generated from scratch *(Made with AI)* under the **MIT License**, so you are free to use it in YouTube/TikTok videos, streams, and server packs.
 
 ---
 
 ## 🇷🇺 Русская версия
 
 **Превратите свой мир Minecraft в уютную зимнюю сказку!**
-**Christmas Holiday 3D Addon** — это праздничное 3D-дополнение (аддон), созданное для совместной работы с основным ресурспаком. Аддон заменяет привычные ванильные блоки и предметы на детализированную новогоднюю 3D-мебель, кованые подсвечники со свечами, подарочные сундуки и нарядные ёлки — **без модов**, **без OptiFine** и **без мерцания текстур (Z-fighting)**.
+**Christmas Holiday 3D Addon** *(Сделано с ИИ)* — это праздничное 3D-дополнение (аддон), созданное для совместной работы с основным ресурспаком. Аддон заменяет привычные ванильные блоки и предметы на детализированную новогоднюю 3D-мебель, кованые подсвечники со свечами, подарочные сундуки и нарядные ёлки — **без модов**, **без OptiFine** и **без мерцания текстур (Z-fighting)**.
 
 ### ✨ Что добавляет этот аддон?
 
@@ -76,5 +76,4 @@ The **Christmas Holiday 3D Addon** is a seasonal expansion designed to seamlessl
 * **В: Пропадут ли подарочные сундуки после 26 декабря?**
   * **О: Нет!** В отличие от стандартной трёхдневной пасхалки разработчиков, здесь праздничные текстуры привязаны ко всем обычным и сундукам-ловушкам и работают 365 дней в году.
 * **В: Можно ли снимать видео с этим аддоном или добавлять его в свои сборки?**
-  * **О: Да, конечно!** Все текстуры и 3D-модели нарисованы с нуля по свободной лицензии **MIT**, поэтому аддон можно свободно использовать в роликах на YouTube/TikTok, на стримах и в сборках.
-
+  * **О: Да, конечно!** Все текстуры и 3D-модели созданы с нуля *(Сделано с ИИ)* по свободной лицензии **MIT**, поэтому аддон можно свободно использовать в роликах на YouTube/TikTok, на стримах и в сборках.

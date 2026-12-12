@@ -14,7 +14,7 @@ Minecraft Java 26.4 • Pack Format 104 • 100% Vanilla (No Mods Required) • 
 
 ## 🇺🇸 English Documentation
 
-### ⬇️ [DOWNLOAD LATEST RELEASE (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com/Valera-Pomidorov/christmas-holiday-3d-addon/tree/main)
+### ⬇️ [DOWNLOAD LATEST RELEASE (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com/Valera-Pomidorov/christmas-holiday-3d-addon)
 
 > **What this pack does:** Upgrades everyday vanilla blocks and items into detailed, volumetric 3D holiday models and modern festive lighting in Minecraft Java 26.4 while keeping full compatibility with vanilla worlds and other resource packs.
 
@@ -49,7 +49,7 @@ Most holiday resource packs rely on flat 2D sprites or heavy, unoptimized models
 * **Medieval Halls & Corridors:** Line stone or wooden walls with **Forged Wall Sconces** for warm, atmospheric candlelit hallways.
 
 ### 🚀 Step-by-Step Installation Guide
-1. Download **`Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip`** from the [Releases page](https://github.com).
+1. Download **`Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip`** from the [Releases page](https://github.com/Valera-Pomidorov/christmas-holiday-3d-addon).
 2. Launch Minecraft and navigate to **Options → Resource Packs → Open Pack Folder** *(or open `.minecraft/resourcepacks` manually)*.
 3. Place the downloaded `.zip` archive directly into the folder **(please do not extract it)**.
 4. Return to the game, move **Christmas Holiday 3D Addon** to the **Selected** column on the right, and click **Done**.
@@ -72,7 +72,7 @@ Most holiday resource packs rely on flat 2D sprites or heavy, unoptimized models
 
 ## 🇷🇺 Русская документация
 
-### ⬇️ [СКАЧАТЬ ПОСЛЕДНИЙ РЕЛИЗ (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com/Valera-Pomidorov/christmas-holiday-3d-addon/tree/main)
+### ⬇️ [СКАЧАТЬ ПОСЛЕДНИЙ РЕЛИЗ (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com/Valera-Pomidorov/christmas-holiday-3d-addon)
 
 > **Что делает этот ресурспак:** Заменяет привычные ванильные блоки и предметы на детализированные объёмные 3D-модели новогоднего декора и современного освещения в Minecraft Java 26.4, сохраняя полную совместимость с чистой игрой и другими ресурспаками.
 

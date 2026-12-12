@@ -125,3 +125,12 @@ Most holiday resource packs rely on flat 2D sprites or heavy, unoptimized models
   **О:** Да, все блики металла, градиенты матового стекла и объём хвои уже прорисованы прямо на текстурах, поэтому модели отлично смотрятся даже со стандартным освещением игры.
 
 **Автор:** `Valera-Pomidorov`
+
+
+
+
+
+
+
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/06bc6833-f9f0-409d-8636-41399f35da64" />

@@ -14,7 +14,7 @@ Minecraft Java 26.4 • Pack Format 104 • 100% Vanilla (No Mods Required) • 
 
 ## 🇺🇸 English Documentation
 
-### ⬇️ [DOWNLOAD LATEST RELEASE (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com)
+### ⬇️ [DOWNLOAD LATEST RELEASE (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com/Valera-Pomidorov/christmas-holiday-3d-addon/tree/main)
 
 > **What this pack does:** Upgrades everyday vanilla blocks and items into detailed, volumetric 3D holiday models and modern festive lighting in Minecraft Java 26.4 while keeping full compatibility with vanilla worlds and other resource packs.
 
@@ -72,7 +72,7 @@ Most holiday resource packs rely on flat 2D sprites or heavy, unoptimized models
 
 ## 🇷🇺 Русская документация
 
-### ⬇️ [СКАЧАТЬ ПОСЛЕДНИЙ РЕЛИЗ (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com)
+### ⬇️ [СКАЧАТЬ ПОСЛЕДНИЙ РЕЛИЗ (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com/Valera-Pomidorov/christmas-holiday-3d-addon/tree/main)
 
 > **Что делает этот ресурспак:** Заменяет привычные ванильные блоки и предметы на детализированные объёмные 3D-модели новогоднего декора и современного освещения в Minecraft Java 26.4, сохраняя полную совместимость с чистой игрой и другими ресурспаками.
 

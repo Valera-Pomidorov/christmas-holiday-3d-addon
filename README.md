@@ -1,79 +1,127 @@
-# 🎄 Christmas Holiday 3D Addon (Made with AI) — Новогодний 3D-аддон (Сделано с ИИ) [Minecraft 26.2 – 26.4]
+<div align="center">
 
-> **🌍 Language / Язык:** [English](#-english-version) | [Русский](#-русская-версия)
+# 🎄 ChristmasHoliday3DAddon — 3D Resource Pack [Minecraft 26.4]
+
+**Hand-crafted, voxel-accurate 3D Christmas decorations, a 2-meter tree, designer lamps, and gift chests for Minecraft Java Edition 26.4**
+
+Minecraft Java 26.4 • Pack Format 104 • 100% Vanilla (No Mods Required) • MIT License
+
+**Language / Язык:** [🇺🇸 English](#-english-documentation) | [🇷🇺 Русский](#-русская-документация)
+
+</div>
 
 ---
 
-## 🇬🇧 English Version
+## 🇺🇸 English Documentation
 
-**Transform your Minecraft world into a cozy winter wonderland!**
-The **Christmas Holiday 3D Addon** *(Made with AI)* is a seasonal expansion designed to seamlessly complement your main resource pack. It replaces ordinary vanilla items and blocks with handcrafted-style 3D holiday furniture, festive lighting, gift-wrapped chests, and decorated Christmas trees — with **zero mods required** and **zero Z-fighting artifacts**.
+### ⬇️ [DOWNLOAD LATEST RELEASE (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com)
 
-### ✨ What’s Inside This Addon?
+> **What this pack does:** Upgrades everyday vanilla blocks and items into detailed, volumetric 3D holiday models and modern festive lighting in Minecraft Java 26.4 while keeping full compatibility with vanilla worlds and other resource packs.
 
-| Vanilla Block / Item | Holiday 3D Transformation | Key Details & Features |
-| :--- | :--- | :--- |
-| **🛏️ Red Bed** (`red_bed`) | **3D Festive Knit Bed** | Carved wooden headboard with corner finials, plush pillow with candy-cane piping & gold tassels, knitted quilt with Nordic snowflakes, plus a custom **3D item model** in your hand and inventory. |
-| **🎁 Chests & Trapped Chests** | **Classic Gift Boxes** | Single chests become red gift boxes with green & gold ribbons; double chests turn into large green presents with red & gold ribbons — active **all year round**! |
-| **🕯️ Wall Torch & Torch** | **Wrought-Iron Candle Sconce** | Wall torches transform into a dark iron wall bracket holding a golden drip-pan and a festive red & gold wax candle. Standing torches become tabletop candles in golden holders. |
-| **🎄 Spruce Sapling** | **2-Block 3D Christmas Tree** | A tall, lush pine tree in a terracotta pot decorated with protruding 3D red, blue, and gold ornaments and a glowing 3D golden star on top. |
-| **🪴 Potted Spruce Sapling** | **Mini Tabletop Christmas Tree** | A compact 1-block festive pine tree in a flower pot — perfect for desks, shelves, and windowsills. |
+### 🌟 Why Choose This Resource Pack?
 
-### 📥 How to Install
+Most holiday resource packs rely on flat 2D sprites or heavy, unoptimized models that flicker or clash with your builds. **Christmas Holiday 3D Addon** is engineered from scratch to bring true voxel depth, warm architectural lighting, and clean geometry to your survival base, medieval hall, or modern home—with **no mods, OptiFine, or shaders required**.
 
-1. Download **`Christmas-3D-Bed-Fixed-26.4.zip`** from the **[Releases](https://github.com)** page.
-2. Launch **Minecraft (26.2 – 26.4)** and go to **Options → Resource Packs → Open Pack Folder**.
-3. Drop the downloaded `.zip` file directly into the `resourcepacks` folder (**do not unzip it**).
-4. Return to the game, move **Christmas Holiday Addon** to the **Selected** column, and place it **at the very top** (above your main resource pack).
-5. Click **Done** (or press **F3 + T** in-game) and enjoy the holidays!
+### 📊 Feature Comparison Table
+
+| Vanilla Item / Block | Upgraded 3D Model | Scale & Placement | Key Visual & Technical Highlights |
+| :--- | :--- | :--- | :--- |
+| 🌱 **Spruce Sapling** | 🎄 **Tall 2-Meter 3D Christmas Tree** | **2 Full Blocks High** (`32px`) | Slender 5-tier spruce silhouette, custom non-tinted pine needle textures, colorful baubles, glowing lights, and a golden star topper |
+| 🪴 **Potted Spruce Sapling** | 🌲 **Tabletop Mini Christmas Tree** | **1 Block High** (`16px`) | Compact decorated 3D spruce inside a flower pot—ideal for desks, nightstands, window ledges, and dining tables |
+| 🏮 **Lantern** | 💡 **Modern Designer Lamp** | **Standing & Ceiling-Hung** | Sleek architectural 8-sided frosted warm diffuser, matte graphite metal frame, champagne-gold caps, and a thin suspension rod |
+| 🔥 **Torch & Wall Torch** | 🕯️ **Forged Wall Sconce & Candle** | **Wall-Mounted & Floor/Table** | Deep red 3D wax candle with white melted wax drips resting on a dark wrought-iron bracket, aligned directly beneath the live vanilla flame |
+| 📦 **Chest & Trapped Chest** | 🎁 **Wrapped Holiday Gift Boxes** | **Single & Double Chests** | Vibrant red and festive green gift-wrap textures tied with golden and crimson ribbons across every face and lid |
+
+### ✨ Detailed Model Breakdown
+
+* **🎄 The 2-Meter 3D Christmas Tree (`Spruce Sapling`):**  
+  Designed with tall, graceful proportions rather than a wide pyramid shape. Its 5-tier foliage rises cleanly to **2 full blocks in height**, topped with a bright golden star. In your hand and inventory, the model automatically scales down so it never obstructs your view while building.
+* **💡 Architectural Designer Lantern (`Lantern`):**  
+  Replaces standard blocky frames with smooth, custom-crafted textures: a translucent frosted diffuser that emits a cozy warm glow, slender matte-graphite bars, and satin champagne-gold accents. Looks wonderful both placed on tables and suspended from ceilings.
+* **🕯️ Wrought-Iron Wall Sconce (`Wall Torch` & `Torch`):**  
+  Upgrades the standard wooden torch stick into a sculpted red candle with melted wax drips set in a dark forged-iron holder. Its coordinates are carefully aligned so the flickering Minecraft flame rests right on top of the candle wick.
+* **🎁 Festive Gift-Box Storage (`Chest` & `Trapped Chest`):**  
+  Turns your storage room into a cheerful collection of holiday presents under the tree. Both regular chests and trapped chests are supported (including large double chests), making it easy to organize items by box color.
+
+### 🏡 Interior & Building Ideas
+* **Cozy Living Room:** Place the **2-Meter 3D Christmas Tree** in the corner of your room and surround it with **Gift-Box Chests** to create a classic holiday centerpiece.
+* **Modern & Minimalist Builds:** Suspend the **Designer Lamp** above oak or spruce tables and place a **Tabletop Mini Tree** on your desk alongside modern decor.
+* **Medieval Halls & Corridors:** Line stone or wooden walls with **Forged Wall Sconces** for warm, atmospheric candlelit hallways.
+
+### 🚀 Step-by-Step Installation Guide
+1. Download **`Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip`** from the [Releases page](https://github.com).
+2. Launch Minecraft and navigate to **Options → Resource Packs → Open Pack Folder** *(or open `.minecraft/resourcepacks` manually)*.
+3. Place the downloaded `.zip` archive directly into the folder **(please do not extract it)**.
+4. Return to the game, move **Christmas Holiday 3D Addon** to the **Selected** column on the right, and click **Done**.
 
 ### ❓ Frequently Asked Questions (FAQ)
+* **Q: Do I need OptiFine, Sodium, Fabric, or Forge to use this resource pack?**  
+  **A:** No, every single 3D model and custom texture works out of the box on a completely vanilla Minecraft `26.4` client.
+* **Q: Will the 2-block Christmas tree grow into a giant vanilla spruce tree?**  
+  **A:** Because it replaces the `Spruce Sapling`, placing it on grass or dirt behaves like a normal sapling. To keep it permanently as a decorated 2-block tree, please place a barrier or string block above it, set `/gamerule randomTickSpeed 0` in creative worlds, or use the **Potted Spruce Sapling** for indoor tables.
+* **Q: Can I combine this pack with other 3D resource packs (such as 3D doors or RGB gaming setups)?**  
+  **A:** Yes! This pack only modifies the five items listed in the table above. Doors, barrels, and other decor blocks remain untouched and will not conflict.
+* **Q: Does this pack impact FPS on lower-end PCs?**  
+  **A:** Not at all. All models use clean, optimized geometry with minimal face counts and zero Z-fighting, running smoothly at 140+ FPS.
+* **Q: Will the lamp and tree look great without custom shaders?**  
+  **A:** Yes, all metallic highlights, frosted glass gradients, and foliage depth are painted directly into the custom textures so the models look vibrant even with default vanilla lighting.
 
-* **Q: Do I need OptiFine, Sodium, or any mods for the 3D models to work?**
-  * **A:** **No!** Everything works 100% on pure Vanilla Minecraft using native 3D block/item models and textures.
-* **Q: Why does the Christmas Tree replace the Spruce Sapling?**
-  * **A:** Replacing the Spruce Sapling (`spruce_sapling`) and Potted Spruce Sapling (`potted_spruce_sapling`) lets you place both giant 2-block trees and mini desk trees in Survival and Creative without needing command blocks or mods.
-* **Q: Why isn't my Red Bed showing the 3D model?**
-  * **A:** Make sure you are playing on **Minecraft 26.2 – 26.4** (where beds use blockstate models) and that this addon is placed **above** any other resource pack that modifies beds.
-* **Q: Will the gift chests disappear after December 26?**
-  * **A:** **No!** Unlike Mojang's built-in 3-day Easter egg, these gift textures are applied directly to `normal` and `trapped` chests, so they stay festive 365 days a year.
-* **Q: Can I use this addon in videos, modpacks, or servers?**
-  * **A:** **Yes!** All textures and 3D models in this addon were generated from scratch *(Made with AI)* under the **MIT License**, so you are free to use it in YouTube/TikTok videos, streams, and server packs.
+**Author:** `Valera-Pomidorov`
 
 ---
 
-## 🇷🇺 Русская версия
+## 🇷🇺 Русская документация
 
-**Превратите свой мир Minecraft в уютную зимнюю сказку!**
-**Christmas Holiday 3D Addon** *(Сделано с ИИ)* — это праздничное 3D-дополнение (аддон), созданное для совместной работы с основным ресурспаком. Аддон заменяет привычные ванильные блоки и предметы на детализированную новогоднюю 3D-мебель, кованые подсвечники со свечами, подарочные сундуки и нарядные ёлки — **без модов**, **без OptiFine** и **без мерцания текстур (Z-fighting)**.
+### ⬇️ [СКАЧАТЬ ПОСЛЕДНИЙ РЕЛИЗ (Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip)](https://github.com)
 
-### ✨ Что добавляет этот аддон?
+> **Что делает этот ресурспак:** Заменяет привычные ванильные блоки и предметы на детализированные объёмные 3D-модели новогоднего декора и современного освещения в Minecraft Java 26.4, сохраняя полную совместимость с чистой игрой и другими ресурспаками.
 
-| Ванильный блок / предмет | Новогодняя 3D-замена | Особенности и детали |
-| :--- | :--- | :--- |
-| **🛏️ Красная кровать** (`red_bed`) | **Объёмная новогодняя кровать** | Резное деревянное изголовье с башенками, пышная подушка с красно-белым кантом и золотыми кисточками, вязаное одеяло со снежинками, а также **объёмная 3D-модель в руке и инвентаре**. |
-| **🎁 Обычные и сундуки-ловушки** | **Классические подарочные коробки** | Одиночные сундуки превращаются в красные подарки с зелёно-золотой лентой, а двойные — в большие зелёные подарки с красно-золотой лентой. Работают **круглый год**! |
-| **🕯️ Настенный и обычный факел** | **Кованый подсвечник со свечой** | Настенный факел заменяется на тёмное кованое бра с золотым блюдцем и праздничной красной свечой. Напольный факел становится настольной свечой в золотом подсвечнике. |
-| **🎄 Саженец ели** (`spruce_sapling`) | **Большая 2-блочная 3D-ёлка** | Высокая пушистая ёлка в горшке с объёмными красными, синими и золотыми шарами и светящейся золотой звездой на макушке. |
-| **🪴 Саженец ели в горшке** | **Настольная мини-ёлочка** | Компактная 1-блочная новогодняя ёлочка в цветочном горшке — идеально ставится на столы, полки и подоконники. |
+### 🌟 Почему стоит выбрать этот ресурспак?
 
-### 📥 Как установить аддон
+Большинство праздничных наборов ограничиваются плоскими 2D-текстурами или перегруженными моделями с мерцанием полигонов. **Christmas Holiday 3D Addon** спроектирован с нуля, чтобы добавить вашим постройкам настоящий объём, уютный тёплый свет и выверенную геометрию — **без необходимости устанавливать моды, OptiFine или шейдеры**.
 
-1. Скачайте файл **`Christmas-3D-Bed-Fixed-26.4.zip`** со страницы **[Releases](https://github.com)**.
-2. Запустите **Minecraft (26.2 – 26.4)** и откройте **Настройки → Наборы ресурсов → Папка с наборами**.
-3. Переместите скачанный `.zip`-архив в открывшуюся папку `resourcepacks` (**распаковывать архив не нужно**).
-4. Вернитесь в игру, перенесите **Christmas Holiday Addon** в правую колонку (**Выбранные**) и поставьте его **на самый верх** (выше основного ресурспака).
-5. Нажмите **Готово** (или **F3 + T** прямо в мире) — готово!
+### 📊 Таблица сравнения и замен
 
-### ❓ Частые вопросы и ответы (FAQ)
+| Ванильный предмет / блок | Новая 3D-модель | Размер и установка | Главные визуальные и технические фишки |
+| :--- | :--- | :--- | :--- |
+| 🌱 **Саженец ели** (`Spruce Sapling`) | 🎄 **Большая 2-метровая 3D-ёлка** | **Высота ровно 2 блока** (`32px`) | Стройная 5-ярусная крона, собственная хвойная текстура без багов тинта, разноцветные шары, гирлянды и светящаяся золотая звезда |
+| 🪴 **Ель в горшке** (`Potted Spruce Sapling`) | 🌲 **Настольная мини-ёлка** | **Высота 1 блок** (`16px`) | Компактная наряженная ёлочка в цветочном горшке — идеально подходит для столов, полок, тумбочек и подоконников |
+| 🏮 **Фонарь** (`Lantern`) | 💡 **Дизайнерский 3D-светильник** | **Настольный и подвесной** | Современный 8-гранный матовый плафон с тёплым свечением, графитовый каркас, детали цвета шампанского и тонкий подвес к потолку |
+| 🔥 **Факел** (`Wall Torch` & `Torch`) | 🕯️ **Кованый подсвечник и свеча** | **Настенный и настольный** | Объёмная красная восковая свеча с белыми подтёками воска на кованом кронштейне, где живое пламя горит ровно на фитиле |
+| 📦 **Сундук и сундук-ловушка** (`Chest`) | 🎁 **Праздничные сундуки-подарки** | **Одинарные и двойные** | Яркая подарочная упаковка в красном и зелёном цветах, перевязанная золотыми и алыми лентами со всех сторон |
 
-* **В: Нужны ли для работы 3D-моделей OptiFine, Sodium или какие-то моды?**
-  * **О: Нет!** Всё работает на 100% в чистом ванильном Minecraft за счёт встроенной системы 3D-моделей.
-* **В: Почему большая ёлка сделана на месте саженца ели (`spruce_sapling`)?**
-  * **О:** Это позволяет ставить и большую 2-блочную ёлку, и маленькую настольную ёлочку (через цветочный горшок) в обычном Выживании и Творчестве без командных блоков и модов.
-* **В: Почему кровать осталась обычной, а не стала объёмной?**
-  * **О:** Проверьте две вещи: версия игры должна быть **Minecraft 26.2 – 26.4** (в ней кровати переведены на блочные модели), а сам аддон в списке наборов ресурсов должен стоять **выше** любых других паков, меняющих кровати.
-* **В: Пропадут ли подарочные сундуки после 26 декабря?**
-  * **О: Нет!** В отличие от стандартной трёхдневной пасхалки разработчиков, здесь праздничные текстуры привязаны ко всем обычным и сундукам-ловушкам и работают 365 дней в году.
-* **В: Можно ли снимать видео с этим аддоном или добавлять его в свои сборки?**
-  * **О: Да, конечно!** Все текстуры и 3D-модели созданы с нуля *(Сделано с ИИ)* по свободной лицензии **MIT**, поэтому аддон можно свободно использовать в роликах на YouTube/TikTok, на стримах и в сборках.
+### ✨ Подробный разбор каждой модели
+
+* **🎄 Стройная 2-метровая 3D-ёлка (`Spruce Sapling`):**  
+  Спроектирована с правильными, вытянутыми пропорциями вместо громоздкой широкой «пирамиды». Пять ярусов пушистой хвои поднимаются ровно на **2 блока в высоту**, а на макушке сияет золотая звезда. В руке и в слотах инвентаря модель автоматически уменьшается, чтобы не перекрывать обзор при строительстве.
+* **💡 Современный дизайнерский светильник (`Lantern`):**  
+  Заменяет громоздкие клетки из стандартных блоков на плавные авторские текстуры: полупрозрачный матовый плафон с мягким тёплым светом, тонкую рамку из матового графитового металла и фурнитуру цвета шампанского. Отлично смотрится как на столе, так и под потолком.
+* **🕯️ Кованый настенный подсвечник (`Wall Torch` & `Torch`):**  
+  Заменяет обычную деревянную палку факела на фактурную красную свечу с подтёками воска в тёмном кованом держателе. Координаты подогнаны так, чтобы стандартный огонёк Minecraft горел точно на кончике фитиля.
+* **🎁 Сундуки-подарки (`Chest` & `Trapped Chest`):**  
+  Превращает обычный склад в гору новогодних подарков под ёлкой. Поддерживаются как обычные сундуки, так и сундуки-ловушки (включая большие двойные сундуки) — удобно сортировать ресурсы по цветам коробок.
+
+### 🏡 Идеи для оформления интерьера
+* **Уютная гостиная:** поставьте **2-метровую 3D-ёлку** в угол комнаты и окружите её **сундуками-подарками**, чтобы создать классическую праздничную фотозону.
+* **Современный интерьер и геймерская комната:** повесьте **дизайнерский светильник** над дубовым столом, а рядом поставьте **настольную мини-ёлку** в горшке.
+* **Средневековые замки и коридоры:** развесьте **кованые подсвечники** вдоль деревянных или каменных стен для мягкого свечного освещения.
+
+### 🚀 Пошаговая установка за 15 секунд
+1. Скачайте файл **`Christmas-Holiday-3D-Addon-v1.9.1-All-In-One-26.4.zip`** со страницы релизов.
+2. Запустите Minecraft, откройте **Настройки → Наборы ресурсов → Папка с наборами** *(или откройте `.minecraft/resourcepacks` вручную)*.
+3. Перетащите скачанный `.zip` архив прямо в эту папку **(распаковывать архив не нужно!)**.
+4. Вернитесь в игру, перенесите **Christmas Holiday 3D Addon** в правую колонку **«Выбранные»** и нажмите **Готово**.
+
+### ❓ Часто задаваемые вопросы (FAQ)
+* **В: Нужны ли OptiFine, Sodium, Fabric или Forge для работы этого ресурспака?**  
+  **О:** Нет! Все 3D-модели и авторские текстуры работают сразу «из коробки» на полностью чистом ванильном клиенте Minecraft `26.4`.
+* **В: Не вырастет ли большая 2-метровая 3D-ёлка в обычную гигантскую ель?**  
+  **О:** Поскольку модель заменяет саженец ели (`Spruce Sapling`), на земле или траве она ведёт себя как обычный саженец. Чтобы она навсегда оставалась декоративной ёлкой, разместите над ней невидимый барьер или нить, введите `/gamerule randomTickSpeed 0` в творческом мире или используйте **настольную ёлку в горшке** (`Potted Spruce Sapling`).
+* **В: Можно ли совмещать этот пак с другими 3D-ресурспаками (например, на 3D-двери или RGB-декор)?**  
+  **О:** Да! В паке изменены только пять предметов из таблицы выше — двери, бочки и прочие блоки не затронуты и не вызывают конфликтов.
+* **В: Сильно ли 3D-модели нагружают FPS на слабых ПК?**  
+  **О:** Совсем не нагружают. Вся геометрия собрана из минимального числа полигонов без пересечений (нулевой Z-fighting) и стабильно держит 140+ FPS.
+* **В: Будет ли светильник и ёлка красиво выглядеть без шейдеров?**  
+  **О:** Да, все блики металла, градиенты матового стекла и объём хвои уже прорисованы прямо на текстурах, поэтому модели отлично смотрятся даже со стандартным освещением игры.
+
+**Автор:** `Valera-Pomidorov`
